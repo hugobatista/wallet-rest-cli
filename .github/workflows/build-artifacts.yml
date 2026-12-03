@@ -22,15 +22,15 @@ jobs:
         echo "datetime: $(date '+%Y-%m-%d %H:%M:%S')"
 
     - name: Checkout
-      uses: actions/checkout@v6.0.2
+      uses: actions/checkout@v7.0.1
     
     - name: Set up Python
-      uses: actions/setup-python@v6.2.0
+      uses: actions/setup-python@v7.1.0
       with:
         python-version: '3.13'
     
     - name: Install uv
-      uses: astral-sh/setup-uv@v8.1.0
+      uses: astral-sh/setup-uv@v10.4.0
 
     - name: Get version
       id: get_version
@@ -42,7 +42,7 @@ jobs:
       run: uv build
 
     - name: Archive all artifacts in dist/
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: dist-v${{ steps.get_version.outputs.version }}
         path: dist/
