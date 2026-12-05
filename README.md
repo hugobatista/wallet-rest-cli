@@ -12,6 +12,8 @@ Warning: This CLI is unofficial and not affiliated with BudgetBakers. Use at you
 
 ### Setup
 
+Requires Python 3.13+; the runtime is pinned in `.python-version`.
+
 Install the package from PyPI:
 
 ```bash
