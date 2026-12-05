@@ -3,7 +3,7 @@ name = "wallet-rest-cli"
 version = "0.0.3"
 description = "Console CLI for querying the BudgetBakers Wallet API"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.15.2"
 license = { text = "MIT" }
 dependencies = [
   "httpx>=0.27",
