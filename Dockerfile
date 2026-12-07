@@ -46,6 +46,6 @@ RUN pip install --no-cache /tmp/*.whl && rm /tmp/*.whl
 USER ${APP_USER}
 
 HEALTHCHECK --interval=300s --timeout=10s --start-period=5s --retries=3 \
-    CMD wallet-rest-cli --version || exit 1
+    CMD wallet-rest-cli --help || exit 1
 
 ENTRYPOINT ["wallet-rest-cli"]
