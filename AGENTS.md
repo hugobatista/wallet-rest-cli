@@ -63,4 +63,4 @@ Entrypoint: `wallet_rest_cli.cli:main` → registered as `wallet-rest-cli` scrip
 - Version lives in `pyproject.toml` — update both there and in `src/wallet_rest_cli/__init__.py`
 - `create_draft_release` workflow: creates draft GitHub release + release branch `release/vX.Y.Z`
 - On published release: `ghcr.yml` (multi-arch Docker image) + `pypi.yml` (PyPI publish via uv build)
-- Docker: `python:3.13-slim`, entrypoint `wallet-rest-cli`
+- Docker runtime: uses the Python version from `.python-version`; entrypoint `wallet-rest-cli`

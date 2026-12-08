@@ -12,7 +12,7 @@ Warning: This CLI is unofficial and not affiliated with BudgetBakers. Use at you
 
 ### Setup
 
-Requires Python 3.12+; the runtime is pinned in `.python-version`.
+Requires Python (see `pyproject.toml` for the supported floor); the runtime is pinned in `.python-version`.
 
 Install the package from PyPI:
 
